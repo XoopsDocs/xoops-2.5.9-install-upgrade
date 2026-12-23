@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: The XOOPS 2.5.9 Install and Upgrade Guide
+  structure:
+    - type: space
+      key: space-xoops-2-5-9-install-upgrade
+      title: The XOOPS 2.5.9 Install and Upgrade Guide
+      path: xoops-2-5-9-install-upgrade
+      default: true
+      content:
+        directory: ./
